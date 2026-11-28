@@ -1,10 +1,9 @@
 ## Hi there 👋, I'm Ahmed Zaher, based in Egypt.
                                                                                                                                                                                         
   ### About Me    
-  - 💼 Software Engineer, working on core logistics systems
+  - 💼 Backend / distributed systems engineer at Noon, working on core logistics and Delivery Estimate
   - 🎓 Graduate of the Faculty of Computer & Artificial Intelligence, Cairo University
-  - 📖 Currently diving deep into database internals — books, papers, and technical articles                                                                                            
-  - 🧠 I enjoy building things and solving hard problems                                    
+  - 🧠 I enjoy building things and solving hard problems                                
   - 📬 Reach me: <a href="mailto:ahmedzaher5788@gmail.com"><img alt="Gmail"                                                                                                             
   src="https://img.shields.io/badge/-ahmedzaher5788@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white"></a>                                                                 
                                                                                                                                                                                         
